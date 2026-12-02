@@ -1,0 +1,73 @@
+{
+  "best_epoch": 3,
+  "accounts": 2000,
+  "net_pct": 0.16239484897633535,
+  "relative_return_pp": 0.09892342313401,
+  "mdd_pct": 3.4347326225927426,
+  "reward_pp": -0.5641122967222714,
+  "relative_utility_pp": -0.5517970050904577,
+  "drawdown_breach_pct": 8.5,
+  "frequency_breach_pct": 85.0,
+  "trade_signals": 14102,
+  "rebalances": 1872,
+  "filled_legs": 7858,
+  "targets_over_half": 11384,
+  "by_days": {
+    "1": {
+      "accounts": 667,
+      "net_pct": -0.07837687888665061,
+      "relative_return_pp": -0.0578548106589751,
+      "mdd_pct": 2.05551155090053,
+      "reward_pp": -0.44323191709566745,
+      "relative_utility_pp": -0.44323191709566745,
+      "drawdown_breach_pct": 2.998500749625187,
+      "frequency_breach_pct": 88.9055472263868,
+      "trade_signals": 1722,
+      "rebalances": 608,
+      "filled_legs": 2451,
+      "targets_over_half": 1432
+    },
+    "2": {
+      "accounts": 667,
+      "net_pct": 0.055799968727187496,
+      "relative_return_pp": -0.0002980694121130475,
+      "mdd_pct": 3.042596336338548,
+      "reward_pp": -0.5413665125170075,
+      "relative_utility_pp": -0.5330442512471236,
+      "drawdown_breach_pct": 6.146926536731634,
+      "frequency_breach_pct": 85.6071964017991,
+      "trade_signals": 3547,
+      "rebalances": 616,
+      "filled_legs": 2681,
+      "targets_over_half": 2828
+    },
+    "5": {
+      "accounts": 666,
+      "net_pct": 0.5102830285721209,
+      "relative_return_pp": 0.35530753344660027,
+      "mdd_pct": 5.208749676271802,
+      "reward_pp": -0.7079541154547875,
+      "relative_utility_pp": -0.6793060148592702,
+      "drawdown_breach_pct": 16.366366366366368,
+      "frequency_breach_pct": 80.48048048048048,
+      "trade_signals": 8833,
+      "rebalances": 648,
+      "filled_legs": 2726,
+      "targets_over_half": 7124
+    }
+  },
+  "positive_allowance": {
+    "accounts": 398,
+    "net_pct": 0.33855470883567057,
+    "relative_return_pp": 0.2442141621367938,
+    "mdd_pct": 3.9237624860857987,
+    "reward_pp": -0.3529224693645524,
+    "relative_utility_pp": -0.3469886817191306,
+    "drawdown_breach_pct": 10.301507537688442,
+    "frequency_breach_pct": 64.57286432160804,
+    "trade_signals": 3360,
+    "rebalances": 372,
+    "filled_legs": 1566,
+    "targets_over_half": 2760
+  }
+}

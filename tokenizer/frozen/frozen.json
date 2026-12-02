@@ -1,0 +1,28 @@
+{
+  "model_hashes": {
+    "trained_codebooks/s02_identity.npy": "344a05bc7394e89985ab8d81a60ef587587c00437009762a1ae555a2c6b41f70",
+    "trained_codebooks/s03_identity.npy": "3c776c3a5ad3c3404e91ab1c3c69a02cfa6cd899bf84c8a2a021b68e3db4bd1f",
+    "trained_codebooks/s04_identity.npy": "571f4a66f6087fbfe8dae7f5f86a34b39bea28ff3c7c233db3351dcb7b74519d",
+    "trained_codebooks/s05_identity.npy": "25def866e721af5a5406792e2d0ab4b8670ca145153eed60ebfc7b1f14e56ed0",
+    "trained_codebooks/s06_identity.npy": "c03c6969f157600fb331ac9a46c93808f373216c1226ec06ac664b80d15ab7e2",
+    "trained_codebooks/s07_identity.npy": "8025a2579fed63a578f9f5f5ee5278815c75f5e6aef004ccc3320f46d0067a70",
+    "trained_codebooks/s08_identity.npy": "37c6e3d57d06ee7822d1d574e1b5ef768c91502c063ecf68786dd33e6ddcc804",
+    "trained_codebooks/s09_identity.npy": "97e4e0959da56405204ca546f297ff26c1d157a23cdf5a2b49f38ff7b9e32b27",
+    "trained_codebooks/s10_identity.npy": "3f3b5fccd541238522306a12d995ca6e075e043b5e2b4cb4aac9813a580b0c60",
+    "trained_codebooks/s11_identity.npy": "c66e3176cab2049b5537ea6b83b15cc84a260eda9e79102fc0dbb5052e6241d4",
+    "trained_codebooks/s12_identity.npy": "8efdf33c5989d7328a09180cae24af7e4f4f85dfab60822161188082600e392b",
+    "trained_codebooks/s13_identity.npy": "d4872e758db266e70d21b86949c00e0a5c6afb5f65145edbdd9d1dbc25b853d3",
+    "trained_codebooks/s14_identity.npy": "64ca9424b7c3a53c7dd65e2d980ef571b146191d015b4b60fd4048e5945378a2",
+    "trained_codebooks/s15_identity.npy": "4869fba76002e0b49299a66ccd4e852fc721c6d087b9717bf6a1f2ea873d6950",
+    "trained_codebooks/s16_identity.npy": "eca19449e56d5307f2a62aba6d5ba46a482787b35e896e45a7890fd38e600708",
+    "trained_codebooks/s17_identity.npy": "91e6ef8d4414e4fc536e7ca01605246e6e1716c9898e7c74ba6320622b2edc34",
+    "trained_codebooks/s18_identity.npy": "ec9e85ef5d8f77e42cd6e714860f5907ea67c219faf4a2cd6f9b7c2cbf25481c",
+    "trained_codebooks/s19_identity.npy": "666e70aff4f3813e3faee429a0408f737e98775c56561662bf5b499d97490003",
+    "trained_codebooks/s20_identity.npy": "443edfd5ed0eef98c51d461015eb1cc1b27d5dc9167a632dc8f793001211f8d1",
+    "selection.json": "867f8896cc11462881cabf250a6f31362e410ccb0c5e9ba8120e8f0655d6181f"
+  },
+  "calibration_passed": true,
+  "all_selection_margins_passed": false,
+  "test_opened": false,
+  "frozen_at": "2026-11-12T20:10:03.668333+08:00"
+}

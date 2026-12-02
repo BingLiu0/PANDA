@@ -1,0 +1,644 @@
+{
+  "schema": "portfolio159.v1",
+  "weight_dimension": 159,
+  "cash_index": 158,
+  "universe_hash": "24ef0c1edd03ae0968c1aa4af7846148f6bae106668c50b6216b1d35a2b42364",
+  "ordered_assets": [
+    {
+      "index": 0,
+      "symbol": "AAPL"
+    },
+    {
+      "index": 1,
+      "symbol": "ACN"
+    },
+    {
+      "index": 2,
+      "symbol": "ADVB"
+    },
+    {
+      "index": 3,
+      "symbol": "AEHL"
+    },
+    {
+      "index": 4,
+      "symbol": "ALEC"
+    },
+    {
+      "index": 5,
+      "symbol": "AMC"
+    },
+    {
+      "index": 6,
+      "symbol": "AMD"
+    },
+    {
+      "index": 7,
+      "symbol": "AMZN"
+    },
+    {
+      "index": 8,
+      "symbol": "ANET"
+    },
+    {
+      "index": 9,
+      "symbol": "APP"
+    },
+    {
+      "index": 10,
+      "symbol": "APPS"
+    },
+    {
+      "index": 11,
+      "symbol": "AQN"
+    },
+    {
+      "index": 12,
+      "symbol": "ARIS"
+    },
+    {
+      "index": 13,
+      "symbol": "ASO"
+    },
+    {
+      "index": 14,
+      "symbol": "AVGO"
+    },
+    {
+      "index": 15,
+      "symbol": "AXS"
+    },
+    {
+      "index": 16,
+      "symbol": "AXTI"
+    },
+    {
+      "index": 17,
+      "symbol": "BABA"
+    },
+    {
+      "index": 18,
+      "symbol": "BAC"
+    },
+    {
+      "index": 19,
+      "symbol": "BE"
+    },
+    {
+      "index": 20,
+      "symbol": "BFLY"
+    },
+    {
+      "index": 21,
+      "symbol": "BILL"
+    },
+    {
+      "index": 22,
+      "symbol": "BITX"
+    },
+    {
+      "index": 23,
+      "symbol": "BMEA"
+    },
+    {
+      "index": 24,
+      "symbol": "BMNR"
+    },
+    {
+      "index": 25,
+      "symbol": "BMY"
+    },
+    {
+      "index": 26,
+      "symbol": "BOXX"
+    },
+    {
+      "index": 27,
+      "symbol": "BSX"
+    },
+    {
+      "index": 28,
+      "symbol": "BTDR"
+    },
+    {
+      "index": 29,
+      "symbol": "CADL"
+    },
+    {
+      "index": 30,
+      "symbol": "CAST"
+    },
+    {
+      "index": 31,
+      "symbol": "CAT"
+    },
+    {
+      "index": 32,
+      "symbol": "CBRS"
+    },
+    {
+      "index": 33,
+      "symbol": "CDNS"
+    },
+    {
+      "index": 34,
+      "symbol": "CDTG"
+    },
+    {
+      "index": 35,
+      "symbol": "CGNT"
+    },
+    {
+      "index": 36,
+      "symbol": "CHYM"
+    },
+    {
+      "index": 37,
+      "symbol": "CIGL"
+    },
+    {
+      "index": 38,
+      "symbol": "CMG"
+    },
+    {
+      "index": 39,
+      "symbol": "COHR"
+    },
+    {
+      "index": 40,
+      "symbol": "CRCL"
+    },
+    {
+      "index": 41,
+      "symbol": "CRDO"
+    },
+    {
+      "index": 42,
+      "symbol": "CRE"
+    },
+    {
+      "index": 43,
+      "symbol": "CRM"
+    },
+    {
+      "index": 44,
+      "symbol": "CRMD"
+    },
+    {
+      "index": 45,
+      "symbol": "CRSP"
+    },
+    {
+      "index": 46,
+      "symbol": "CRSR"
+    },
+    {
+      "index": 47,
+      "symbol": "CSCO"
+    },
+    {
+      "index": 48,
+      "symbol": "DARE"
+    },
+    {
+      "index": 49,
+      "symbol": "DELL"
+    },
+    {
+      "index": 50,
+      "symbol": "DJT"
+    },
+    {
+      "index": 51,
+      "symbol": "DRAM"
+    },
+    {
+      "index": 52,
+      "symbol": "DTCKF"
+    },
+    {
+      "index": 53,
+      "symbol": "EBAY"
+    },
+    {
+      "index": 54,
+      "symbol": "EOSE"
+    },
+    {
+      "index": 55,
+      "symbol": "EVGN"
+    },
+    {
+      "index": 56,
+      "symbol": "EVGO"
+    },
+    {
+      "index": 57,
+      "symbol": "F"
+    },
+    {
+      "index": 58,
+      "symbol": "FDVV"
+    },
+    {
+      "index": 59,
+      "symbol": "FIVN"
+    },
+    {
+      "index": 60,
+      "symbol": "FSLY"
+    },
+    {
+      "index": 61,
+      "symbol": "GLDM"
+    },
+    {
+      "index": 62,
+      "symbol": "GOOG"
+    },
+    {
+      "index": 63,
+      "symbol": "GOOGL"
+    },
+    {
+      "index": 64,
+      "symbol": "HCTI"
+    },
+    {
+      "index": 65,
+      "symbol": "HGV"
+    },
+    {
+      "index": 66,
+      "symbol": "HNST"
+    },
+    {
+      "index": 67,
+      "symbol": "HUBC"
+    },
+    {
+      "index": 68,
+      "symbol": "IEFA"
+    },
+    {
+      "index": 69,
+      "symbol": "INTC"
+    },
+    {
+      "index": 70,
+      "symbol": "INVX"
+    },
+    {
+      "index": 71,
+      "symbol": "IONQ"
+    },
+    {
+      "index": 72,
+      "symbol": "IPW"
+    },
+    {
+      "index": 73,
+      "symbol": "KTOS"
+    },
+    {
+      "index": 74,
+      "symbol": "LBRT"
+    },
+    {
+      "index": 75,
+      "symbol": "LCFY"
+    },
+    {
+      "index": 76,
+      "symbol": "LITE"
+    },
+    {
+      "index": 77,
+      "symbol": "LMT"
+    },
+    {
+      "index": 78,
+      "symbol": "MARA"
+    },
+    {
+      "index": 79,
+      "symbol": "MCHI"
+    },
+    {
+      "index": 80,
+      "symbol": "META"
+    },
+    {
+      "index": 81,
+      "symbol": "MLGO"
+    },
+    {
+      "index": 82,
+      "symbol": "MOBX"
+    },
+    {
+      "index": 83,
+      "symbol": "MRNA"
+    },
+    {
+      "index": 84,
+      "symbol": "MRVL"
+    },
+    {
+      "index": 85,
+      "symbol": "MSFT"
+    },
+    {
+      "index": 86,
+      "symbol": "MU"
+    },
+    {
+      "index": 87,
+      "symbol": "NASA"
+    },
+    {
+      "index": 88,
+      "symbol": "NCPL"
+    },
+    {
+      "index": 89,
+      "symbol": "NFLX"
+    },
+    {
+      "index": 90,
+      "symbol": "NLY"
+    },
+    {
+      "index": 91,
+      "symbol": "NOW"
+    },
+    {
+      "index": 92,
+      "symbol": "NUE"
+    },
+    {
+      "index": 93,
+      "symbol": "NVDA"
+    },
+    {
+      "index": 94,
+      "symbol": "NVO"
+    },
+    {
+      "index": 95,
+      "symbol": "NXPI"
+    },
+    {
+      "index": 96,
+      "symbol": "ODD"
+    },
+    {
+      "index": 97,
+      "symbol": "OGN"
+    },
+    {
+      "index": 98,
+      "symbol": "OKLO"
+    },
+    {
+      "index": 99,
+      "symbol": "OMDA"
+    },
+    {
+      "index": 100,
+      "symbol": "ORCL"
+    },
+    {
+      "index": 101,
+      "symbol": "OSCR"
+    },
+    {
+      "index": 102,
+      "symbol": "OSW"
+    },
+    {
+      "index": 103,
+      "symbol": "PAY"
+    },
+    {
+      "index": 104,
+      "symbol": "PCLA"
+    },
+    {
+      "index": 105,
+      "symbol": "PG"
+    },
+    {
+      "index": 106,
+      "symbol": "PMI"
+    },
+    {
+      "index": 107,
+      "symbol": "POLA"
+    },
+    {
+      "index": 108,
+      "symbol": "PPCB"
+    },
+    {
+      "index": 109,
+      "symbol": "PR"
+    },
+    {
+      "index": 110,
+      "symbol": "PURR"
+    },
+    {
+      "index": 111,
+      "symbol": "QNRX"
+    },
+    {
+      "index": 112,
+      "symbol": "RGNX"
+    },
+    {
+      "index": 113,
+      "symbol": "RKT"
+    },
+    {
+      "index": 114,
+      "symbol": "RLX"
+    },
+    {
+      "index": 115,
+      "symbol": "SCHD"
+    },
+    {
+      "index": 116,
+      "symbol": "SCKT"
+    },
+    {
+      "index": 117,
+      "symbol": "SDOT"
+    },
+    {
+      "index": 118,
+      "symbol": "SEG"
+    },
+    {
+      "index": 119,
+      "symbol": "SEPN"
+    },
+    {
+      "index": 120,
+      "symbol": "SGLY"
+    },
+    {
+      "index": 121,
+      "symbol": "SGOV"
+    },
+    {
+      "index": 122,
+      "symbol": "SHIP"
+    },
+    {
+      "index": 123,
+      "symbol": "SKHY"
+    },
+    {
+      "index": 124,
+      "symbol": "SMCI"
+    },
+    {
+      "index": 125,
+      "symbol": "SMR"
+    },
+    {
+      "index": 126,
+      "symbol": "SMTK"
+    },
+    {
+      "index": 127,
+      "symbol": "SNDK"
+    },
+    {
+      "index": 128,
+      "symbol": "SOXL"
+    },
+    {
+      "index": 129,
+      "symbol": "SOXS"
+    },
+    {
+      "index": 130,
+      "symbol": "SPCX"
+    },
+    {
+      "index": 131,
+      "symbol": "SPUS"
+    },
+    {
+      "index": 132,
+      "symbol": "STAK"
+    },
+    {
+      "index": 133,
+      "symbol": "STLN"
+    },
+    {
+      "index": 134,
+      "symbol": "TEM"
+    },
+    {
+      "index": 135,
+      "symbol": "TOVX"
+    },
+    {
+      "index": 136,
+      "symbol": "TQQQ"
+    },
+    {
+      "index": 137,
+      "symbol": "TRUG"
+    },
+    {
+      "index": 138,
+      "symbol": "TSLA"
+    },
+    {
+      "index": 139,
+      "symbol": "TSLL"
+    },
+    {
+      "index": 140,
+      "symbol": "TSM"
+    },
+    {
+      "index": 141,
+      "symbol": "UBER"
+    },
+    {
+      "index": 142,
+      "symbol": "UNH"
+    },
+    {
+      "index": 143,
+      "symbol": "URGN"
+    },
+    {
+      "index": 144,
+      "symbol": "USDE"
+    },
+    {
+      "index": 145,
+      "symbol": "UTI"
+    },
+    {
+      "index": 146,
+      "symbol": "VIOT"
+    },
+    {
+      "index": 147,
+      "symbol": "VSAT"
+    },
+    {
+      "index": 148,
+      "symbol": "VXUS"
+    },
+    {
+      "index": 149,
+      "symbol": "VZ"
+    },
+    {
+      "index": 150,
+      "symbol": "WDC"
+    },
+    {
+      "index": 151,
+      "symbol": "WFF"
+    },
+    {
+      "index": 152,
+      "symbol": "WKHS"
+    },
+    {
+      "index": 153,
+      "symbol": "XBI"
+    },
+    {
+      "index": 154,
+      "symbol": "XOM"
+    },
+    {
+      "index": 155,
+      "symbol": "XYZ"
+    },
+    {
+      "index": 156,
+      "symbol": "YINN"
+    },
+    {
+      "index": 157,
+      "symbol": "ZSQR"
+    },
+    {
+      "index": 158,
+      "symbol": "__CASH__"
+    }
+  ]
+}
