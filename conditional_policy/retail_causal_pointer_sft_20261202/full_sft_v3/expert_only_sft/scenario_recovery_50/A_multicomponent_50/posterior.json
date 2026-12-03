@@ -1,0 +1,16 @@
+{
+  "opening": {
+    "slope": 0.33307453989982605,
+    "intercept": 1.0636674165725708,
+    "rows": 229,
+    "gold_multi": 0.6462882161140442
+  },
+  "later": {
+    "slope": 0.4000049829483032,
+    "intercept": 1.370304822921753,
+    "rows": 1487,
+    "gold_multi": 0.8217887878417969
+  },
+  "conditional_inverse_temperature": 0.8070348501205444,
+  "seed": 20261203
+}

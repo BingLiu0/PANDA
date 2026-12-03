@@ -3,6 +3,18 @@ import numpy as np
 import torch
 from torch import nn
 from torch.nn import functional as F
+# Historical PPO checkpoints require their original frozen proposal distribution.
+import os
+import sys
+from pathlib import Path
+import paths
+
+base = Path(os.environ.get("PANDA_PPO_BASE_ROOT", paths.PROJECT.parent / "PANDA-ppo-reproduction"))
+if not (base / "model/fast_hybrid.py").is_file():
+    raise RuntimeError("Historical PPO requires its matching SFT base. See docs/training.md, 历史 PPO 实验.")
+sys.path.append(str(base / "model"))
+if "PANDA_SFT_CHECKPOINTS" not in os.environ:
+    paths.CHECKPOINTS = base / "checkpoints"
 from fast_hybrid import LiveHybrid
 from networks import blob, decode_keys, tensor
 

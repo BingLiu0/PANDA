@@ -1,37 +1,25 @@
 # PANDA · Portfolio Autoregressive Next Decision Architecture
 
-PANDA 每五分钟读取可见行情、当前股票与现金权重和近期组合决策，输出 HOLD 或一个完整目标 Portfolio。此版本的 SFT 策略为 `new_hybrid`，RL 使用 PPO 学习交易门控和候选组合排序，允许任一候选股票占 100%。用户可接受的回撤与交易频率随账户一起输入策略。
+当前 SFT 模型为 **ConditionalPolicy**。每五分钟输入可见行情、当前账户和近期已执行的组合历史，生成 HOLD 或一个完整目标组合。模型的分层权重、冻结码本、路由参数和加载代码位于 [conditional_policy](conditional_policy/)；[清单](conditional_policy/manifest.json) 记录每个发布文件的 SHA-256。
 
-| 入口 | 内容 |
-|---|---|
-| [tokenizer](tokenizer/) | 相对资产位置编解码、权重残差量化、已冻结的码本及训练与往返测试 |
-| [model](model/) | 逐账户专家标签、SFT 两个组合候选头、融合、PPO 采样及评估 |
-| [checkpoints](checkpoints/) | SFT 常用整码头、开放组合头、词表、融合参数及 PPO 最佳权重。加载 PPO 时需要整套文件 |
-| [数据准备](docs/data.md) | 行情格式、模拟账户、时间切分、标签、奖励和生成命令 |
-| [模型与训练](docs/training.md) | 输入输出、历史长度、训练参数、评估口径与复现命令 |
-| [results](results/) | SFT、PPO 测试和 SFT 连续回测的汇总指标 |
+## 验证模型
 
-## 快速复核
-
-Tokenizer 的往返测试使用 NumPy 和 CPU，安装后从仓库根目录运行。
+使用 Python 3.10。文件校验仅依赖 Python 标准库；复测输出需要 Linux、CUDA 版 PyTorch 2.5.1、NumPy 2.2.5 和 SciPy 1.15.3。在仓库根目录执行：
 
 ```bash
-python -m unittest discover -s tokenizer -p 'test*.py'
+python conditional_policy/verify.py --files-only
+python conditional_policy/verify.py
 ```
 
-评估已发布模型需要 NVIDIA GPU、CUDA 版 PyTorch，以及本地生成或已有的 RL 数据目录。该目录应包含 `market/panel.npz` 和 `output/rl/test/`。
+第二条命令对 4 条各 14 步的固定输入逐位置比较动作和整码的联合哈希。输入使用已编码的行情特征。真实账户与原始行情需要另外准备。
 
-```bash
-export PANDA_DATA_ROOT=/path/to/prepared-data
-torchrun --standalone --nproc-per-node=2 model/evaluate.py --split test
-```
+## 当前 SFT 的独立测试结果
 
-## 此版本的实测结果
+| 指标 | 结果 |
+|---|---:|
+| HOLD / TRADE 动作准确率 | 79.34% |
+| 专家调仓召回率 | 54.26% |
+| 已触发的专家调仓中，成分数预测正确率 | 45.10% |
+| 全部专家调仓点的严格整码命中率 | 3.22% |
 
-| 评测 | 样本 | 结果 |
-|---|---|---|
-| SFT 严格整码命中 | 2,000 个测试账户，36,006 个专家调仓点 | 完整命中 1,327 次，3.69% |
-| SFT 连续回测 | 100 个模拟账户，209 个交易日 | 平均扣费收益 +7.115%，平均最大回撤 27.870%，收益中位数 −0.870% |
-| PPO 独立测试 | 2,000 个模拟账户，混合 1/2/5 日轨迹 | 最佳验证轮为第 3 轮。平均扣费收益 +0.1624%，相对 HOLD 收益 +0.0989 个百分点，平均最大回撤 3.4347% |
-
-PPO 测试的交易频率超限率为 85.0%。计入频率和回撤惩罚后，相对 HOLD 的平均净效用为 −0.5518 个百分点。100 户连续回测与 2,000 户短轨迹测试使用不同模型、期限与账户，收益应分别解读。
+[测试明细](results/conditional_sft.json) · [Tokenizer](tokenizer/) · [数据准备](docs/data.md) · [模型与训练](docs/training.md)

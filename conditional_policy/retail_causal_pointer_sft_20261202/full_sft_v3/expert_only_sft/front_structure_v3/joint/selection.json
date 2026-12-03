@@ -1,0 +1,134 @@
+{
+  "checkpoint": "epoch_12.pt",
+  "sha256": "f283c5ffc2efa53a6204a85eeb171dbf2ea1aa9b64ecd275e2736183ce9b4b28",
+  "epoch": 12,
+  "delta": 0.015,
+  "threshold": -0.6410399675369263,
+  "cal": {
+    "points": 79404,
+    "expert": 17205,
+    "trades": 18399,
+    "tp": 9411,
+    "hits": 426,
+    "strict": 0.024760244115082826,
+    "recall": 0.5469921534437664,
+    "precision": 0.5114951899559759,
+    "overall_exact": 0.6754949372827566,
+    "multi_rate": 0.7373226805804663,
+    "predicted_components": [
+      4833,
+      6528,
+      7038
+    ],
+    "cash_only": 87,
+    "sizes": [
+      {
+        "n": 2508,
+        "trig": 1460,
+        "count": 784,
+        "support": 373,
+        "ordered": 373,
+        "hits": 373,
+        "strict": 0.14872408293460926
+      },
+      {
+        "n": 8578,
+        "trig": 3734,
+        "count": 1560,
+        "support": 1057,
+        "ordered": 857,
+        "hits": 18,
+        "strict": 0.002098391233387736
+      },
+      {
+        "n": 6119,
+        "trig": 4217,
+        "count": 1399,
+        "support": 876,
+        "ordered": 370,
+        "hits": 35,
+        "strict": 0.005719888870730511
+      }
+    ],
+    "first_failure": {
+      "gate": 7794,
+      "count": 5668,
+      "support": 1437,
+      "order": 706,
+      "shape": 1174
+    },
+    "threshold": -0.6410399675369263,
+    "fp": 8988,
+    "fpr": 0.14450393093136546,
+    "count_acc": 0.39772606524280096,
+    "count_accuracy_all_expert": 0.5125254286544609
+  },
+  "confirm": {
+    "points": 76596,
+    "expert": 18114,
+    "trades": 20601,
+    "tp": 10342,
+    "hits": 521,
+    "strict": 0.028762283316771557,
+    "recall": 0.5709396047256265,
+    "precision": 0.5020144653172176,
+    "overall_exact": 0.6363778787404042,
+    "multi_rate": 0.782000873743993,
+    "predicted_components": [
+      4491,
+      8267,
+      7843
+    ],
+    "cash_only": 137,
+    "sizes": [
+      {
+        "n": 2385,
+        "trig": 1460,
+        "count": 867,
+        "support": 396,
+        "ordered": 396,
+        "hits": 396,
+        "strict": 0.1660377358490566
+      },
+      {
+        "n": 8700,
+        "trig": 4235,
+        "count": 2067,
+        "support": 1674,
+        "ordered": 1160,
+        "hits": 89,
+        "strict": 0.010229885057471265
+      },
+      {
+        "n": 7029,
+        "trig": 4647,
+        "count": 1830,
+        "support": 1211,
+        "ordered": 435,
+        "hits": 36,
+        "strict": 0.005121638924455826
+      }
+    ],
+    "first_failure": {
+      "gate": 7772,
+      "count": 5578,
+      "support": 1483,
+      "order": 1290,
+      "shape": 1470
+    },
+    "threshold": -0.6410399675369263,
+    "fp": 10259,
+    "fpr": 0.1754214972128176,
+    "count_acc": 0.4606459098820344,
+    "count_accuracy_all_expert": 0.4908358175996467
+  },
+  "eligible": true,
+  "grade": [
+    true,
+    3,
+    521,
+    0.4606459098820344,
+    0.5709396047256265
+  ],
+  "equal_rate_threshold": -0.5671716928482056
+}

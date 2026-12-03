@@ -1,0 +1,132 @@
+{
+  "selected": {
+    "blend": 1.0,
+    "allocation": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "score": 0.08917712762388419
+  },
+  "candidates": [
+    {
+      "blend": 0.0,
+      "allocation": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score": 0.08208340232228034
+    },
+    {
+      "blend": 0.25,
+      "allocation": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score": 0.08538567746104053
+    },
+    {
+      "blend": 0.5,
+      "allocation": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score": 0.08650248063567254
+    },
+    {
+      "blend": 0.75,
+      "allocation": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score": 0.08819335364380965
+    },
+    {
+      "blend": 1.0,
+      "allocation": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "score": 0.08917712762388419
+    }
+  ],
+  "net_gain_by_count": [
+    0.0,
+    -0.008854997954116295,
+    -0.004886764439695562,
+    0.018016271836825408,
+    0.048348228005460535,
+    0.025468595325946808,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "validation_examples": [
+    2331,
+    7083,
+    3021,
+    683,
+    233,
+    36,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

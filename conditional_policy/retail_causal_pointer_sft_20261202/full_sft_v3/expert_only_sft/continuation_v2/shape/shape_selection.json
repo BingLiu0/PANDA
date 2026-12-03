@@ -1,0 +1,71 @@
+{
+  "primary_val_joint": "conditional",
+  "primary_val_strict": "conditional",
+  "arms": {
+    "history": {
+      "strict": {
+        "epoch": 1,
+        "sha256": "f103438234176b3e128af8a883b206bb2e4ab054aec49326b56014dea5d268a7",
+        "val_joint": 2.808660915087431,
+        "strict_hits": 470,
+        "threshold": -0.6311929225921631
+      },
+      "joint": {
+        "epoch": 0,
+        "sha256": "254528103b409ac689f7804a2b23ff757a159788a06659ff684927ca94001909",
+        "val_joint": 2.794323955639815,
+        "strict_hits": 416,
+        "threshold": -0.6311929225921631
+      }
+    },
+    "guard": {
+      "strict": {
+        "epoch": 1,
+        "sha256": "967d060e18664a00bd1dcb7fcd01d1086fe5374ba2fb2449b57a1caa5d469fe8",
+        "val_joint": 2.7608577753763934,
+        "strict_hits": 487,
+        "threshold": -0.6311929225921631
+      },
+      "joint": {
+        "epoch": 1,
+        "sha256": "967d060e18664a00bd1dcb7fcd01d1086fe5374ba2fb2449b57a1caa5d469fe8",
+        "val_joint": 2.7608577753763934,
+        "strict_hits": 487,
+        "threshold": -0.6311929225921631
+      }
+    },
+    "kernel": {
+      "strict": {
+        "epoch": 2,
+        "sha256": "f70df7cf38319df6732ea4d7e1c991b2900e4ed570de6342eb024829d1403efe",
+        "val_joint": 2.758938928659146,
+        "strict_hits": 487,
+        "threshold": -0.6311929225921631
+      },
+      "joint": {
+        "epoch": 1,
+        "sha256": "4a2a50108719cea72bc3e8c642c5c260a99ed9dddbc1d856e0295e1e4f268d95",
+        "val_joint": 2.7587797161065617,
+        "strict_hits": 470,
+        "threshold": -0.6311929225921631
+      }
+    },
+    "conditional": {
+      "strict": {
+        "epoch": 3,
+        "sha256": "ea029ce8de5c23459d4420594695f9a118090f61e06a310abf59f43eec8fd602",
+        "val_joint": 2.7540492802216456,
+        "strict_hits": 487,
+        "threshold": -0.6311929225921631
+      },
+      "joint": {
+        "epoch": 3,
+        "sha256": "ea029ce8de5c23459d4420594695f9a118090f61e06a310abf59f43eec8fd602",
+        "val_joint": 2.7540492802216456,
+        "strict_hits": 487,
+        "threshold": -0.6311929225921631
+      }
+    }
+  },
+  "selection_data": "train and validation only; no new test consumed by selection"
+}

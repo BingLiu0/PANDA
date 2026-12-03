@@ -19,8 +19,7 @@ logs/
 *.pt
 *.npz
 *.npy
-!/checkpoints/new_closed/best.pt
-!/checkpoints/new_open/best.pt
-!/checkpoints/new_closed/lookup.npz
 !/checkpoints/ppo/best.pt
 !/tokenizer/frozen/trained_codebooks/*.npy
+!/conditional_policy/**/*.pt
+!/conditional_policy/**/trained_codebooks/*.npy

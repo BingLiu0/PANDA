@@ -1,0 +1,41 @@
+{
+  "rule": {
+    "gate": "learned",
+    "g_keep": -0.5796101689338684,
+    "g_enter": -0.5796101689338684,
+    "mix": 0.5,
+    "bias_single": 2.0,
+    "bias_pair": 1.0,
+    "assets": false,
+    "weight": false
+  },
+  "validation": {
+    "acc": 0.8107371794871795,
+    "recall": 0.5264536406495547,
+    "precision": 0.5367156208277704,
+    "f1": 0.5315351051170171,
+    "simple": 0.04179364388332608,
+    "pair": 0.0051813471502590676,
+    "single": 0.15535714285714286,
+    "pair_support": 0.17501439263097293,
+    "pair_5pp": 0.035693724812895795,
+    "multi_recall": 0.37998772252915897,
+    "multi_output": 0.7316421895861148
+  },
+  "reference": {
+    "acc": 0.8075320512820513,
+    "recall": 0.44944997380827656,
+    "precision": 0.533416226297793,
+    "f1": 0.4878464818763326,
+    "simple": 0.013495864170657379,
+    "pair": 0.0,
+    "single": 0.055357142857142855,
+    "pair_support": 0.15947035118019573,
+    "pair_5pp": 0.02936096718480138,
+    "multi_recall": 0.3934929404542664,
+    "multi_output": 0.8977308050979174
+  },
+  "checked": 432,
+  "points": 18720,
+  "protocol": "first 30 forward dates select epoch; last 30 select decoder; unchanged opening; training 50 epochs each"
+}

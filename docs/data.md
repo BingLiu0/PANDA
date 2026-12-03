@@ -43,17 +43,7 @@ python data_prep/rl_demonstrations.py
 
 ## 最终 SFT 标签
 
-上一步生成基础账户与轨迹。正式 SFT 使用 `model/build_expert.py` 逐账户重新求解。每个五分钟时刻，以这个账户自己的成交前持仓和现金为起点，将候选目标持有至下一交易日同一时刻，求解含手续费和五分钟路径最大金额回撤的长仓线性规划。在账户单位净值下比较量化往返后的可执行候选、池级候选和继续持有。只有调仓效用超过 HOLD 1 bp 才生成 TRADE。实际只执行当下动作，更新股数和现金，五分钟后重新规划。未来价格只参与专家评分和成交结算。
-
-```bash
-for split in train validation test; do
-  python model/build_expert.py "$split" --jobs 12
-  python model/prepare.py "$split"
-done
-python model/package_data.py
-```
-
-`model/data/<split>/joint.npz` 供两个 SFT 分支训练；`shared.npz` 含训练损失计算所需的路径与映射。`trajectories.npz` 与 `complete_codes.npz` 提供完整专家轨迹和码。基础账户和 RL 样本放在 `$PANDA_DATA_ROOT/output/{sft,rl}/{train,validation,test}/`；`accounts.jsonl` 给出账户起点、股票池和预算，`trajectories.npz` 引用市场时间段并保存参考账本。
+当前 SFT 对每个五分钟决策使用专家前缀。候选组合的扣费收益和回撤由未来一个交易日的路径评估；未来信息仅用于构造标签。用于当前模型的构造与加载代码位于 [SFT 数据构建模块](../conditional_policy/retail_sim_sft_rl_20261130/sft_market_diversity_v1/)。公开仓库提供算法源码和推理校验输入，训练所用的完整市场路径、模拟账户、轨迹与特征缓存由项目另行存储。
 
 ## RL 轨迹与个人约束
 

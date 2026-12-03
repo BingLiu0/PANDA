@@ -1,0 +1,61 @@
+{
+  "epoch": 7,
+  "policy": {
+    "threshold": -0.19128566980361938,
+    "mode": "specialist",
+    "bias": 2.1
+  },
+  "confirm": {
+    "points": 76596,
+    "trades": 18114,
+    "tp": 7161,
+    "fp": 5448,
+    "tn": 53034,
+    "fn": 10953,
+    "single": 2385,
+    "pair": 8700,
+    "single_hits": 508,
+    "pair_hits": 70,
+    "single_codes_before_gate": 1206,
+    "pair_codes_before_gate": 354,
+    "hits": 578,
+    "simple": 11085,
+    "simple_recalled": 4061,
+    "simple_size": 2201,
+    "pair_ordered": 606,
+    "accuracy": 0.7858765470781764,
+    "simple_exact": 0.0521425349571493,
+    "trade_recall": 0.3953295793309043,
+    "trade_precision": 0.5679276707113966
+  },
+  "calibration": {
+    "points": 79404,
+    "trades": 17205,
+    "tp": 6971,
+    "fp": 4665,
+    "tn": 57534,
+    "fn": 10234,
+    "single": 2508,
+    "pair": 8578,
+    "single_hits": 512,
+    "pair_hits": 18,
+    "single_codes_before_gate": 1336,
+    "pair_codes_before_gate": 266,
+    "hits": 530,
+    "simple": 11086,
+    "simple_recalled": 4010,
+    "simple_size": 1866,
+    "pair_ordered": 427,
+    "accuracy": 0.8123646163921213,
+    "simple_exact": 0.047808046184376694,
+    "trade_recall": 0.4051729148503342,
+    "trade_precision": 0.5990890340323135
+  },
+  "loss": {
+    "train": 6.510057462310791,
+    "validation": 7.733984703063965,
+    "test": 7.6807034378051755
+  },
+  "sha256": "eb6863ff3c13f4775abb166b7168b9bd9148a6f994485f9cbaac9469db3f355f",
+  "checkpoint": "epoch_07.pt"
+}
