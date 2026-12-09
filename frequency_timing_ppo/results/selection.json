@@ -1,0 +1,79 @@
+{
+  "research_epoch": 3,
+  "source_sha256": "43ef5abdec358a02a7a9a48d53280495dfe1d25e4822a45c34046a6090d6de39",
+  "arm": "learned",
+  "evaluation_requested": true,
+  "validation": {
+    "results": {
+      "previous": {
+        "n": 124,
+        "net": -0.006890050012960599,
+        "hold": -0.0003836432404518894,
+        "mdd": 0.056786331032203916,
+        "events": 364,
+        "excess": 6,
+        "utility": -0.016324121946779666,
+        "opportunities": 1451,
+        "approvals": 364,
+        "dd_excess": 0.008614609287890308,
+        "risk_violations": 20,
+        "active": 35,
+        "wins": 0,
+        "ties": 124,
+        "losses": 0
+      },
+      "widen_only": {
+        "n": 124,
+        "net": -0.008596706667644609,
+        "hold": -0.0003836432404518894,
+        "mdd": 0.06244378462891019,
+        "events": 517,
+        "excess": 94,
+        "utility": -0.023013167559063623,
+        "opportunities": 601,
+        "approvals": 517,
+        "dd_excess": 0.00890945097779799,
+        "risk_violations": 24,
+        "active": 44,
+        "wins": 16,
+        "ties": 86,
+        "losses": 22
+      },
+      "learned": {
+        "n": 124,
+        "net": -0.009145667867108926,
+        "hold": -0.0003836432404518894,
+        "mdd": 0.05995808060851054,
+        "events": 422,
+        "excess": 12,
+        "utility": -0.018709923537341928,
+        "opportunities": 1112,
+        "approvals": 422,
+        "dd_excess": 0.008115494831526349,
+        "risk_violations": 22,
+        "active": 40,
+        "wins": 13,
+        "ties": 90,
+        "losses": 21
+      },
+      "learned_original_only": {
+        "n": 124,
+        "net": -0.0075536527333667875,
+        "hold": -0.0003836432404518894,
+        "mdd": 0.05668809555611622,
+        "events": 349,
+        "excess": 5,
+        "utility": -0.01668015097245664,
+        "opportunities": 1768,
+        "approvals": 349,
+        "dd_excess": 0.008468325915741735,
+        "risk_violations": 20,
+        "active": 35,
+        "wins": 4,
+        "ties": 113,
+        "losses": 7
+      }
+    },
+    "passes_previous_guardrail": false
+  }
+}

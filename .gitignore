@@ -23,3 +23,7 @@ logs/
 !/tokenizer/frozen/trained_codebooks/*.npy
 !/conditional_policy/**/*.pt
 !/conditional_policy/**/trained_codebooks/*.npy
+!/frequency_timing_ppo/sft.pt
+!/frequency_timing_ppo/timing.pt
+!/frequency_timing_ppo/training/initial_timing.pt
+/frequency_timing_ppo/pretrained/*/*.safetensors

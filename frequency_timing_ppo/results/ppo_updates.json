@@ -1,0 +1,26 @@
+[
+  {
+    "forks": 688,
+    "trade_won": 326,
+    "mean_delta_bp": 12.805388541892171,
+    "new_opportunities": 255,
+    "new_win": 114,
+    "old_win": 212
+  },
+  {
+    "forks": 731,
+    "trade_won": 348,
+    "mean_delta_bp": -16.558810602873564,
+    "new_opportunities": 247,
+    "new_win": 111,
+    "old_win": 237
+  },
+  {
+    "forks": 728,
+    "trade_won": 338,
+    "mean_delta_bp": -33.02415832877159,
+    "new_opportunities": 253,
+    "new_win": 115,
+    "old_win": 223
+  }
+]

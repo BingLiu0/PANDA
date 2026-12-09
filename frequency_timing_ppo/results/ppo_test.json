@@ -1,0 +1,73 @@
+{
+  "results": {
+    "previous": {
+      "n": 2000,
+      "net": -2.0808036980446477e-05,
+      "hold": 0.0006347142584232133,
+      "mdd": 0.01967852097225423,
+      "events": 2715,
+      "excess": 0,
+      "utility": -0.0021172077059337705,
+      "opportunities": 9995,
+      "approvals": 2715,
+      "dd_excess": 0.0005840622133696538,
+      "risk_violations": 46,
+      "active": 410,
+      "wins": 0,
+      "ties": 2000,
+      "losses": 0
+    },
+    "widen_only": {
+      "n": 2000,
+      "net": -0.001304858256159735,
+      "hold": 0.0006347142584232133,
+      "mdd": 0.021626270921391105,
+      "events": 9285,
+      "excess": 1,
+      "utility": -0.0070307360492291165,
+      "opportunities": 10440,
+      "approvals": 9287,
+      "dd_excess": 0.0009620728996255943,
+      "risk_violations": 56,
+      "active": 521,
+      "wins": 172,
+      "ties": 1592,
+      "losses": 236
+    },
+    "learned": {
+      "n": 2000,
+      "net": -0.0005830817754036899,
+      "hold": 0.0006347142584232133,
+      "mdd": 0.02025892512390496,
+      "events": 4462,
+      "excess": 0,
+      "utility": -0.0037142456394884233,
+      "opportunities": 10402,
+      "approvals": 4462,
+      "dd_excess": 0.000766398765848425,
+      "risk_violations": 55,
+      "active": 446,
+      "wins": 150,
+      "ties": 1686,
+      "losses": 164
+    },
+    "learned_original_only": {
+      "n": 2000,
+      "net": 0.00017994820234867753,
+      "hold": 0.0006347142584232133,
+      "mdd": 0.019253436836431496,
+      "events": 2502,
+      "excess": 0,
+      "utility": -0.001765489959787489,
+      "opportunities": 10107,
+      "approvals": 2502,
+      "dd_excess": 0.000534391769905308,
+      "risk_violations": 41,
+      "active": 401,
+      "wins": 50,
+      "ties": 1916,
+      "losses": 34
+    }
+  },
+  "passes_previous_guardrail": false
+}

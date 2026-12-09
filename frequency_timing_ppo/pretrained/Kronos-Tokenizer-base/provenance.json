@@ -1,0 +1,8 @@
+{
+  "repo": "NeoQuasar/Kronos-Tokenizer-base",
+  "revision": "0e0117387f39004a9016484a186a908917e22426",
+  "sha256": {
+    "config.json": "2366e7ccfec76cbc19cf3c4c1b9c5d901be336ca1e83f2d2292c9bff381b77a2",
+    "model.safetensors": "59d85f6af76a2c3b8240ea06cb21db4213b4eeca053f246b23e29cf832fc6bee"
+  }
+}

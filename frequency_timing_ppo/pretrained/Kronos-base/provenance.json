@@ -1,0 +1,8 @@
+{
+  "repo": "NeoQuasar/Kronos-base",
+  "revision": "2b554741eca47781b64468546e77fef3e85130e6",
+  "sha256": {
+    "config.json": "77ebc3038b647709b92be002f801d72e1a385f4c8c2c5aa1cc6cf21fcfe44eb2",
+    "model.safetensors": "abff193acab6db1a0368e9773e75799d11403b6d054ee6d5f0a11aeabc5f4b83"
+  }
+}

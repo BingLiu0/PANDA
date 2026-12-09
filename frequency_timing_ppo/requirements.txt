@@ -1,0 +1,9 @@
+numpy==2.2.5
+scipy==1.15.3
+einops==0.8.1
+pandas==2.2.3
+huggingface_hub==0.35.3
+safetensors==0.5.3
+tqdm==4.67.1
+tzdata>=2024.1
+# Install the CUDA build of torch==2.5.1 for your platform first.
