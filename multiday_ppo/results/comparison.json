@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "old": {
+      "mean": -0.0010307013446387168,
+      "median": -0.024509526463371567,
+      "mean_mdd": 0.16422687087437482,
+      "worst_mdd": 0.6163847868970598,
+      "gainers": 317,
+      "risk_excess": 639,
+      "trades": 22487,
+      "freq_excess": 0,
+      "relative_utility_pct": -1.2163911271819177
+    },
+    "D": {
+      "mean": 0.00129407950851567,
+      "median": -0.024117920302412665,
+      "mean_mdd": 0.16176892678774568,
+      "worst_mdd": 0.6163847868970598,
+      "gainers": 326,
+      "risk_excess": 635,
+      "trades": 22769,
+      "freq_excess": 0,
+      "relative_utility_pct": -0.6642048088473165
+    },
+    "hold": {
+      "mean": -0.009513871886286659,
+      "median": -0.027926875195424194,
+      "mean_mdd": 0.1419176571784797,
+      "worst_mdd": 0.45884555028971385,
+      "gainers": 300,
+      "risk_excess": 610,
+      "trades": 0,
+      "freq_excess": 0,
+      "relative_utility_pct": 0.0
+    },
+    "user": {
+      "mean": -0.013122784501699009,
+      "median": -0.0330179615100466,
+      "mean_mdd": 0.16155209766694514,
+      "worst_mdd": 0.3984118053631269,
+      "gainers": 373,
+      "risk_excess": 691,
+      "trades": 31470,
+      "freq_excess": 0,
+      "relative_utility_pct": -1.384411204795706
+    }
+  },
+  "structures": {
+    "old": {
+      "fills": 22487,
+      "full": 1240,
+      "switch": 0
+    },
+    "D": {
+      "fills": 22769,
+      "full": 1260,
+      "switch": 0
+    }
+  },
+  "paired_gain_pp": 0.23247808531543884,
+  "interval_pp": [
+    0.0753337146922608,
+    0.4003708741391014
+  ],
+  "fee_gain_pp": -0.010692266003386693,
+  "gross_gain_pp": 0.24317035131882553,
+  "pnl_usd": {
+    "old": -888.8210470793334,
+    "D": -535.2999731094264
+  },
+  "unaffected_max_delta": 0.0,
+  "new_fills": 237,
+  "wins": 100,
+  "ties": 811,
+  "losses": 89
+}

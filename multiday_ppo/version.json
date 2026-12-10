@@ -1,0 +1,12 @@
+{
+  "name": "multiday-partial-ppo",
+  "version": "2026-12-10",
+  "files": {
+    "checkpoints/edge.npz": "60379da0f2edc26164d16badeb9f997d52ce01e6c2bc2bc4341ceb1320aa5f1c",
+    "checkpoints/locked_policy.json": "0fdda31c98739ff5601d6ad6e42bbe0993fe6519030de1a8c15b8e57397af43f",
+    "checkpoints/sft.pt": "2905f3cf09c94fa6a8b6e9c468f703456bb50c869fa982a194a98c8fd28266a7",
+    "checkpoints/sizer.pt": "5bb23142336b1c4b3c757d3c0310b7e57243e631f3ee8670703f48c8f85f8139",
+    "checkpoints/timing.pt": "074cc536e07f6204e25985c0291973378816bfc3e45b3f3a15323d9d0636a7a9",
+    "../conditional_policy/manifest.json": "004e44dcddbcb5373c275b374e8bc4ff1c4760d309ac8397f81e062ed538e047"
+  }
+}

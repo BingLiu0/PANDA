@@ -1,0 +1,136 @@
+{
+  "ppo_sha256": "0fdda31c98739ff5601d6ad6e42bbe0993fe6519030de1a8c15b8e57397af43f",
+  "quota_enforced": false,
+  "excess_trades": 0,
+  "execution_rule": "last_filled_target_v1",
+  "same_target_hold": 0,
+  "period": [
+    "2026-01-02",
+    "2026-10-30"
+  ],
+  "days": 209,
+  "accounts": 1000,
+  "decision_points": 16302000,
+  "summary": {
+    "ppo": {
+      "mean": 0.00129407950851567,
+      "median": -0.024117920302412665,
+      "mean_mdd": 0.16176892678774568,
+      "worst_mdd": 0.6163847868970598,
+      "gainers": 326,
+      "risk_excess": 635,
+      "trades": 22769,
+      "freq_excess": 0,
+      "relative_utility_pct": -0.6642048088473165
+    },
+    "sft": {
+      "mean": -0.02148579951442095,
+      "median": -0.040208702037326016,
+      "mean_mdd": 0.18433342580518725,
+      "worst_mdd": 0.6854526920212023,
+      "gainers": 289,
+      "risk_excess": 667,
+      "trades": 31951,
+      "freq_excess": 49,
+      "relative_utility_pct": -5.014242925438088
+    },
+    "hold": {
+      "mean": -0.009513871886286659,
+      "median": -0.027926875195424194,
+      "mean_mdd": 0.1419176571784797,
+      "worst_mdd": 0.45884555028971385,
+      "gainers": 300,
+      "risk_excess": 610,
+      "trades": 0,
+      "freq_excess": 0,
+      "relative_utility_pct": 0.0
+    },
+    "user": {
+      "mean": -0.013122784501699009,
+      "median": -0.0330179615100466,
+      "mean_mdd": 0.16155209766694514,
+      "worst_mdd": 0.3984118053631269,
+      "gainers": 373,
+      "risk_excess": 691,
+      "trades": 31470,
+      "freq_excess": 0,
+      "relative_utility_pct": -1.384411204795706
+    }
+  },
+  "comparison": {
+    "sft": {
+      "diff_pp": 2.277987902293662,
+      "wins": 242,
+      "ties": 595,
+      "losses": 163
+    },
+    "hold": {
+      "diff_pp": 1.080795139480233,
+      "wins": 202,
+      "ties": 614,
+      "losses": 184
+    },
+    "user": {
+      "diff_pp": 1.441686401021468,
+      "wins": 417,
+      "ties": 273,
+      "losses": 310
+    }
+  },
+  "outcomes": [
+    16278795,
+    22769,
+    0,
+    436
+  ],
+  "trade_components": {
+    "1": 1845,
+    "2": 9993,
+    "3": 2195,
+    "4": 1336,
+    "5": 4480,
+    "6": 2738,
+    "7": 465,
+    "8": 75,
+    "9": 57,
+    "10": 10,
+    "11": 11
+  },
+  "executed_components": {
+    "1": 1409,
+    "2": 9993,
+    "3": 2195,
+    "4": 1336,
+    "5": 4480,
+    "6": 2738,
+    "7": 465,
+    "8": 75,
+    "9": 57,
+    "10": 10,
+    "11": 11
+  },
+  "freq_positive": 750,
+  "positive_budget_vs_hold": {
+    "diff_pp": 1.441060185973644,
+    "wins": 202,
+    "ties": 364,
+    "losses": 184
+  },
+  "active": 386,
+  "fees": 379461.2755048102,
+  "legs": 73338,
+  "final_all_cash": 127,
+  "final_all_rkt": 9,
+  "daily_peak_all_rkt": 64,
+  "final_mean_rkt": 0.03600627071337448,
+  "max_nav_diff_usd": 1.5425030142068863e-09,
+  "max_fees_diff_usd": 2.7284841053187847e-11,
+  "max_dd_diff": 3.774758283725532e-15,
+  "mean_fees_pct_initial_capital": 0.29312405018193854,
+  "top_10_share_of_trades": 0.18349510299090868,
+  "median_executions": 0.0,
+  "zero_remaining_points": 4198465,
+  "zero_remaining_raw_trade": 0,
+  "zero_remaining_repeat": 0,
+  "zero_remaining_fills": 0
+}

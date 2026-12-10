@@ -1,8 +1,10 @@
 # PANDA · Portfolio Autoregressive Next Decision Architecture
 
-当前发布方案为 **频率约束多资产 SFT + 放宽提案择时 PPO**。冻结的 ConditionalPolicy 为频率约束 SFT 提供参考组合；SFT 提出完整目标组合，PPO 决定本次执行还是继续持有。最终推理代码、两层权重、输入格式和两步调用示例在 [frequency_timing_ppo](frequency_timing_ppo/)。[训练和数据准备](frequency_timing_ppo/training/README.md) · [千户回测结果](frequency_timing_ppo/results/backtest.md)
+当前发布版本为 **部分调仓 PPO＋低频账户多日收益模型**（2026-12-10）。频率约束多资产 SFT 提出组合，仓位模型决定调仓幅度，PPO 决定执行或等待。对年度调仓额度为 1–24 次的账户，模型还会在纽约时间 10:00 比较继续持有与一次分散调仓的预期扣费收益和回撤。[推理、训练和复测入口](multiday_ppo/) · [权重清单](multiday_ppo/version.json)
 
-同一批 1,000 户、209 个交易日，模型户均扣费收益率 −0.827%，同基座 SFT −2.149%，始终 HOLD −0.951%。模型户均最大回撤 16.829%，始终 HOLD 14.192%。短窗口验证未通过原晋级条件，保留各评测口径便于复核。
+在 2026 年 1–10 月同一批 1,000 个模拟账户、209 个交易日的连续回测中，等权户均扣费收益率为 **+0.1294%**，上一版部分调仓 PPO 为 −0.1031%，始终 HOLD 为 −0.9514%。本版平均最大回撤为 16.18%，635 户超过个人回撤上限，0 户超过年度调仓额度。按金额统计，户均净盈亏为 −535.30 美元。[千户回测与短轨迹测试报告](multiday_ppo/results/backtest.md)
+
+此前发布的频率约束多资产 SFT 与放宽提案择时 PPO 提供共享的行情编码与账户回放组件。[基础组件与原版结果](frequency_timing_ppo/)
 
 ## 底层 ConditionalPolicy
 

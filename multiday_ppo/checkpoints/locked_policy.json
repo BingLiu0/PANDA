@@ -1,0 +1,24 @@
+{
+  "candidates": [
+    {
+      "cut_pp": 0.0,
+      "extra_overflow": 0,
+      "net_gain": -0.00010238129146873274,
+      "risk_increase": 4.783132659817377e-05
+    },
+    {
+      "cut_pp": 0.75,
+      "extra_overflow": 0,
+      "net_gain": 0.0,
+      "risk_increase": 0.0
+    }
+  ],
+  "cut_pp": 0.75,
+  "edge": "60379da0f2edc26164d16badeb9f997d52ce01e6c2bc2bc4341ceb1320aa5f1c",
+  "extra_overflow": 0,
+  "net_gain": 0.0,
+  "offset": 0.0,
+  "parent": "074cc536e07f6204e25985c0291973378816bfc3e45b3f3a15323d9d0636a7a9",
+  "risk_increase": 0.0,
+  "sizer": "5bb23142336b1c4b3c757d3c0310b7e57243e631f3ee8670703f48c8f85f8139"
+}

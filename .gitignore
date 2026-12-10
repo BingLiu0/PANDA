@@ -27,3 +27,7 @@ logs/
 !/frequency_timing_ppo/timing.pt
 !/frequency_timing_ppo/training/initial_timing.pt
 /frequency_timing_ppo/pretrained/*/*.safetensors
+!/multiday_ppo/checkpoints/sft.pt
+!/multiday_ppo/checkpoints/sizer.pt
+!/multiday_ppo/checkpoints/timing.pt
+!/multiday_ppo/checkpoints/edge.npz

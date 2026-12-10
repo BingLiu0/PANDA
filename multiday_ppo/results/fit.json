@@ -1,0 +1,16 @@
+{
+  "parent": "074cc536e07f6204e25985c0291973378816bfc3e45b3f3a15323d9d0636a7a9",
+  "asset_first": "2024-07-30",
+  "asset_last": "2025-05-01",
+  "asset_days": 190,
+  "training_accounts": 3671,
+  "first": "2025-06-02",
+  "last": "2025-10-03",
+  "latest_label": "2025-10-31",
+  "days": 53,
+  "mean_net_pp": -0.12314978665175186,
+  "mean_mdd_delta_pp": -0.4055534390209523,
+  "paired_positive": 0.5074911468264778,
+  "mean_utility_pp": 0.0974604532032924,
+  "sha256": "60379da0f2edc26164d16badeb9f997d52ce01e6c2bc2bc4341ceb1320aa5f1c"
+}
